@@ -17,7 +17,8 @@ import ColoringCanvas from './components/ColoringCanvas';
 const SUPABASE_URL =
   process.env.EXPO_PUBLIC_SUPABASE_URL || 'https://supabase.co';
 const SUPABASE_ANON_KEY =
-  process.env.EXPO_PUBLIC_SUPABASE_ANON_KEY || 'YOUR_SUPABASE_ANON_KEY';
+  process.env.EXPO_PUBLIC_SUPABASE_ANON_KEY || 'sb_publishable_2D2yDFlVq8lhujgyu5E7iA_HKxaSMwZ';
+
 
 const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
