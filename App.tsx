@@ -15,7 +15,7 @@ import ColoringCanvas from './components/ColoringCanvas';
 
 // Uses Expo Environment Variables if set, with your project URL as fallback
 const SUPABASE_URL =
-  process.env.EXPO_PUBLIC_SUPABASE_URL || 'https://supabase.co';
+  process.env.EXPO_PUBLIC_SUPABASE_URL || 'https://ocvbyroyudtsyptzrfid.supabase.co';
 const SUPABASE_ANON_KEY =
   process.env.EXPO_PUBLIC_SUPABASE_ANON_KEY || 'sb_publishable_2D2yDFlVq8lhujgyu5E7iA_HKxaSMwZ';
 
