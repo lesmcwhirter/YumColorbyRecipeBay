@@ -1,1 +1,18 @@
-
+{
+  "expo": {
+    "name": "YumColor",
+    "slug": "yumcolor-by-recipebay",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.recipebay.yumcolor"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "YOUR_EXPO_PROJECT_ID"
+      }
+    }
+  }
+}
